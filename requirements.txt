@@ -12,7 +12,7 @@ jinja2==2.11.3              # via aiohttp-jinja2
 markupsafe==1.1.0         # via jinja2
 multidict==4.5.2          # via aiohttp, yarl
 psycopg2==2.9.11         # via aiopg
-pyyaml==3.13
+pyyaml==6.0.5
 trafaret-config==2.0.2
 trafaret==1.2.0
 #yarl==1.17.1               # via aiohttp
